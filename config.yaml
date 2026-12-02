@@ -1,0 +1,33 @@
+name: "Speedtest (Ookla)"
+version: "0.1.0"
+slug: "speedtest_ookla"
+description: "Runs the official Ookla Speedtest CLI against fixed servers on a schedule and publishes download, upload and ping to Home Assistant over MQTT"
+url: "https://github.com/maroliar/ha-addon-speedtest-ookla"
+arch:
+  - amd64
+  - aarch64
+init: false
+
+options:
+  servers:
+    - 58482
+    - 35422
+    - 55324
+  interval_minutes: 60
+  offset_minutes: 5
+  mqtt:
+    host: "core-mosquitto"
+    port: 1883
+    user: ""
+    pass: ""
+
+schema:
+  servers:
+    - "int(1,)"
+  interval_minutes: "int(15,1440)"
+  offset_minutes: "int(0,59)"
+  mqtt:
+    host: "str"
+    port: "port"
+    user: "str"
+    pass: "password"

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local test/debug artifacts from development
+*_debug.html
+build.js
+
+# Windows / editor junk
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# macOS junk (in case anyone else on the project uses it)
+.DS_Store
+
+# Secrets - just in case a local test .env ever gets created
+.env
+
+# Local notes for the AI assistant (not published)
+CLAUDE.md
